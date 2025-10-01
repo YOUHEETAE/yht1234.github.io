@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Freelancer Jekyll theme  
 =========================
 
@@ -30,3 +31,6 @@ View this jekyll theme in action [here](https://jeromelachaud.com/freelancer-the
 
 ---------
 For more details, read the [documentation](http://jekyllrb.com/)
+=======
+# yht1234.github.io
+>>>>>>> a0e5f2728f8b0666571b7f8e39219189eda9e5c8
